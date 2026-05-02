@@ -1,0 +1,14 @@
+# Xcode
+#
+build/
+DerivedData/
+*.moved-aside
+*.xcuserstate
+*.xcworkspace/xcuserdata/
+
+# OS X
+#
+.DS_Store
+
+# Project Specific
+TokyoTravelGuide/Resources/

@@ -6,8 +6,27 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		3F6522BE2FA5FE2E0021FBA3 /* TripDay.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F6522BD2FA5FE2E0021FBA3 /* TripDay.swift */; };
+		3F6522C02FA5FE560021FBA3 /* WebView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F6522BF2FA5FE560021FBA3 /* WebView.swift */; };
+		3F6522C42FA5FEA40021FBA3 /* ItineraryListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F6522C32FA5FEA40021FBA3 /* ItineraryListView.swift */; };
+		3F6522C62FA5FEC20021FBA3 /* FeaturedPhotosView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F6522C52FA5FEC20021FBA3 /* FeaturedPhotosView.swift */; };
+		3F6522C82FA623280021FBA3 /* PawPathAnimationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F6522C72FA623280021FBA3 /* PawPathAnimationView.swift */; };
+		3F6522CA2FA627140021FBA3 /* DayPlanView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F6522C92FA627140021FBA3 /* DayPlanView.swift */; };
+		3F6522CC2FA638B30021FBA3 /* ZoomableImageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F6522CB2FA638B30021FBA3 /* ZoomableImageView.swift */; };
+		3F6522D72FA674150021FBA3 /* ItinerarySummaryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F6522D62FA674150021FBA3 /* ItinerarySummaryView.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		3F6522AC2FA5FC400021FBA3 /* TokyoTravelGuide.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TokyoTravelGuide.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		3F6522BD2FA5FE2E0021FBA3 /* TripDay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TripDay.swift; sourceTree = "<group>"; };
+		3F6522BF2FA5FE560021FBA3 /* WebView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebView.swift; sourceTree = "<group>"; };
+		3F6522C32FA5FEA40021FBA3 /* ItineraryListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ItineraryListView.swift; sourceTree = "<group>"; };
+		3F6522C52FA5FEC20021FBA3 /* FeaturedPhotosView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeaturedPhotosView.swift; sourceTree = "<group>"; };
+		3F6522C72FA623280021FBA3 /* PawPathAnimationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PawPathAnimationView.swift; sourceTree = "<group>"; };
+		3F6522C92FA627140021FBA3 /* DayPlanView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DayPlanView.swift; sourceTree = "<group>"; };
+		3F6522CB2FA638B30021FBA3 /* ZoomableImageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ZoomableImageView.swift; sourceTree = "<group>"; };
+		3F6522D62FA674150021FBA3 /* ItinerarySummaryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ItinerarySummaryView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -34,6 +53,14 @@
 			children = (
 				3F6522AE2FA5FC400021FBA3 /* TokyoTravelGuide */,
 				3F6522AD2FA5FC400021FBA3 /* Products */,
+				3F6522BD2FA5FE2E0021FBA3 /* TripDay.swift */,
+				3F6522BF2FA5FE560021FBA3 /* WebView.swift */,
+				3F6522C32FA5FEA40021FBA3 /* ItineraryListView.swift */,
+				3F6522C52FA5FEC20021FBA3 /* FeaturedPhotosView.swift */,
+				3F6522C72FA623280021FBA3 /* PawPathAnimationView.swift */,
+				3F6522C92FA627140021FBA3 /* DayPlanView.swift */,
+				3F6522CB2FA638B30021FBA3 /* ZoomableImageView.swift */,
+				3F6522D62FA674150021FBA3 /* ItinerarySummaryView.swift */,
 			);
 			sourceTree = "<group>";
 		};
@@ -119,6 +146,14 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				3F6522CA2FA627140021FBA3 /* DayPlanView.swift in Sources */,
+				3F6522D72FA674150021FBA3 /* ItinerarySummaryView.swift in Sources */,
+				3F6522CC2FA638B30021FBA3 /* ZoomableImageView.swift in Sources */,
+				3F6522C62FA5FEC20021FBA3 /* FeaturedPhotosView.swift in Sources */,
+				3F6522C02FA5FE560021FBA3 /* WebView.swift in Sources */,
+				3F6522BE2FA5FE2E0021FBA3 /* TripDay.swift in Sources */,
+				3F6522C82FA623280021FBA3 /* PawPathAnimationView.swift in Sources */,
+				3F6522C42FA5FEA40021FBA3 /* ItineraryListView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

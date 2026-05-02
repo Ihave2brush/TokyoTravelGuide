@@ -9,13 +9,22 @@ import SwiftUI
 
 struct ContentView: View {
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
+        TabView {
+            ItinerarySummaryView()
+                .tabItem {
+                    Label("行程總覽", systemImage: "calendar.day.timeline.left")
+                }
+
+            ItineraryListView()
+                .tabItem {
+                    Label("行程清單", systemImage: "list.bullet.rectangle")
+                }
+
+            FeaturedPhotosView()
+                .tabItem {
+                    Label("精選照片", systemImage: "photo.on.rectangle.angled")
+                }
         }
-        .padding()
     }
 }
 
