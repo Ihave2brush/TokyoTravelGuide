@@ -22,6 +22,3 @@
 - **導覽**: NavigationStack + TabView
 - **組件**: UIViewRepresentable (UIScrollView, WKWebView)
 - **動畫**: Path Animation + Spring Timing
-
----
-詳細技術細節請參閱 `TokyoTravelGuide/Resources/TECH_README.md` (如有存取權限)。
